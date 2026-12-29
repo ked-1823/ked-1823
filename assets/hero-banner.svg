@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Kedar Mane AI Engineering Control Banner">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#13152A"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#70A5FD" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#70A5FD"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#334155" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="318" rx="16" fill="url(#heroBg)" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  <rect x="2" y="2" width="956" height="316" rx="15" fill="url(#gridPat)"/>
+  <rect x="2" y="2" width="956" height="316" rx="15" fill="url(#glowLeft)"/>
+  <rect x="2" y="2" width="956" height="316" rx="15" fill="url(#glowRight)"/>
+
+  <!-- Corner HUD brackets -->
+  <path d="M 16 32 L 16 16 L 32 16" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.7"/>
+  <path d="M 944 288 L 944 304 L 928 304" fill="none" stroke="#A855F7" stroke-width="1.8" stroke-opacity="0.7"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="40" y="26" width="250" height="24" rx="12" fill="#0F1B33" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="54" cy="38" r="4" fill="#22D3EE"/>
+  <text x="66" y="42" fill="#93C5FD" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.7">SYS.ONLINE // AI ENGINEER</text>
+
+  <text x="920" y="42" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="500" letter-spacing="0.6">PALGHAR, IN  ·  B.TECH IT '27  ·  GITHUB: ked-1823</text>
+
+  <!-- Main Identity (Left Column <= 568px) -->
+  <text x="40" y="108" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">KEDAR MANE</text>
+  <rect x="40" y="121" width="164" height="3.5" rx="1.75" fill="url(#accentLine)"/>
+
+  <text x="40" y="152" fill="#70A5FD" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="15.2" font-weight="600" letter-spacing="0.15">AI Executive Engineer  ·  AI/ML &amp; GenAI Developer</text>
+
+  <text x="40" y="185" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">Building retrieval-grounded LLM systems, FastAPI inference APIs,</text>
+  <text x="40" y="205" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400">and applied ML/CV pipelines from experimentation to deployment.</text>
+  <text x="40" y="227" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Exploring industrial AI &amp; shop-floor systems at EDWPL (Nov 2026).</text>
+
+  <!-- Domain Pills (End strictly <= 568px) -->
+  <rect x="40" y="256" width="138" height="28" rx="6" fill="#0F2236" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/><text x="109.0" y="274" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.2" font-weight="600">RAG &amp; LLM Systems</text><rect x="188" y="256" width="117" height="28" rx="6" fill="#121E38" stroke="#70A5FD" stroke-opacity="0.45" stroke-width="1"/><text x="246.5" y="274" text-anchor="middle" fill="#70A5FD" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.2" font-weight="600">FastAPI &amp; REST</text><rect x="315" y="256" width="124" height="28" rx="6" fill="#1F1638" stroke="#BF91F3" stroke-opacity="0.45" stroke-width="1"/><text x="377.0" y="274" text-anchor="middle" fill="#BF91F3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.2" font-weight="600">Applied ML &amp; CV</text><rect x="449" y="256" width="104" height="28" rx="6" fill="#0E2926" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/><text x="501.0" y="274" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.2" font-weight="600">320 LeetCode</text>
+
+  <!-- Right HUD Character Card -->
+  <rect x="600" y="68" width="322" height="220" rx="12" fill="#0F172A" fill-opacity="0.94" stroke="#2B3B5C" stroke-width="1.2"/>
+  <rect x="600" y="68" width="322" height="36" rx="12" fill="#162038"/>
+  <rect x="600" y="92" width="322" height="12" fill="#162038"/>
+  <line x1="600" y1="104" x2="922" y2="104" stroke="#2B3B5C" stroke-width="1"/>
+
+  <!-- Geometric Neural Core Emblem -->
+  <polygon points="626,78 634,82.5 634,91.5 626,96 618,91.5 618,82.5" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="626" cy="87" r="2.6" fill="#A855F7"/>
+  <text x="644" y="91" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.2" font-weight="700" letter-spacing="0.8">CHARACTER PROFILE // HUD</text>
+
+  <text x="618" y="132" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8">CLASS</text><text x="688" y="132" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600">AI &amp; Software Engineer</text><line x1="618" y1="143" x2="904" y2="143" stroke="#1E293B" stroke-width="1"/><text x="618" y="164" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8">LEVEL</text><text x="688" y="164" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600">Engineer in Progress</text><line x1="618" y1="175" x2="904" y2="175" stroke="#1E293B" stroke-width="1"/><text x="618" y="196" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8">SPEC</text><text x="688" y="196" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600">ML · GenAI · RAG · APIs</text><line x1="618" y1="207" x2="904" y2="207" stroke="#1E293B" stroke-width="1"/><text x="618" y="228" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8" font-weight="600" letter-spacing="0.8">GUILD</text><text x="688" y="228" fill="#BF91F3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600">EDWPL · AI Executive</text><line x1="618" y1="239" x2="904" y2="239" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- HUD Footer Status -->
+  <rect x="618" y="252" width="286" height="22" rx="5" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="630" cy="263" r="3.5" fill="#34D399"/>
+  <text x="640" y="267" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2" font-weight="600">ACTIVE FOCUS: Production RAG &amp; Agentic AI</text>
+</svg>

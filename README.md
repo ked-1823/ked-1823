@@ -82,7 +82,7 @@
 
 ## 03 · Mission Log — Featured Projects
 
-> Six engineering missions selected from public repositories and model deployments — focused on grounded retrieval, safety guardrails, from-scratch model training, ML systems, and computer vision.
+> Three engineering missions selected from public repositories and model deployments — focused on grounded retrieval, safety guardrails, and from-scratch language model training.
 
 ### `MISSION 01` · RAG Personal Knowledge Assistant
 **Class:** Full-Stack GenAI &amp; Vector Retrieval &nbsp;|&nbsp; **Repo:** [`ked-1823/rag-personal-knowledge-assistant`](https://github.com/ked-1823/rag-personal-knowledge-assistant) &nbsp;|&nbsp; **Live:** [Vercel App](https://rag-personal-knowledge-assistant.vercel.app)
@@ -120,48 +120,6 @@ Next.js UI <- FastAPI /chat <- OpenRouter LLM (Grounded Prompt) <- Top-K Similar
 - **Built:** Trained and exported a **5.3M-parameter** (`5,310,720` float32 weights in `safetensors`) `LlamaForCausalLM` base text-completion model (`4` layers, `4` attention heads, `256` hidden dim, `256` context length, `8,192`-token byte-level BPE tokenizer) trained for **1,862 steps** to a best validation loss of **2.8390**.
 - **Stack:** `PyTorch` `LlamaForCausalLM` `Hugging Face Transformers` `Safetensors` `Byte-Level BPE`
 
----
-
-### `MISSION 04` · LifeScreen Analytics — Behavioral Risk Intelligence
-**Class:** End-to-End Applied ML &nbsp;|&nbsp; **Repo:** [`ked-1823/LifeScreen-Analytics`](https://github.com/ked-1823/LifeScreen-Analytics) &nbsp;|&nbsp; **Demo:** [Streamlit App](https://lifescreen-analytics.streamlit.app/)
-
-- **Problem:** Translating multi-factor daily smartphone behavior into interpretable addiction risk assessments and habit benchmarks.
-- **Built:** Evaluated Logistic Regression, Decision Tree, and **Random Forest** models on a 7,500-row smartphone usage dataset, deploying the best model inside an interactive `Streamlit` and `Plotly` dashboard comparing user inputs against population averages across Low, Moderate, and High risk tiers.
-- **Stack:** `Python` `Scikit-learn` `Random Forest` `Pandas` `NumPy` `Plotly` `Streamlit` `Joblib`
-
----
-
-### `MISSION 05` · Mental Health Emotion Detection API &amp; Space
-**Class:** Fine-Tuned NLP Deployment &nbsp;|&nbsp; **Repo:** [`ked-1823/text-identification-fastapi-project`](https://github.com/ked-1823/text-identification-fastapi-project) &nbsp;|&nbsp; **Live:** [HF Gradio Space](https://huggingface.co/spaces/kedar18/distil-bert-model) · [Render API Docs](https://text-identification-fastapi-project.onrender.com/docs)
-
-- **Problem:** Classifying text across mental-health risk states (`Normal`, `Depression`, `Suicidal`, `Anxiety`) with confidence scores and alert thresholds.
-- **Built:** Fine-tuned `DistilBertForSequenceClassification`, exposed a `FastAPI` `POST /predict` endpoint returning per-class probabilities and high-confidence suicidal alert flags, evaluated with `classification_report`, and shipped a `Gradio` UI on Hugging Face Spaces alongside a Render API deployment.
-- **Stack:** `Python` `PyTorch` `DistilBERT` `Hugging Face Transformers` `FastAPI` `Uvicorn` `Gradio` `Scikit-learn` `Render` `HF Spaces`
-
----
-
-### `MISSION 06` · Computer Vision Detection Suite
-**Class:** Real-Time Vision &amp; Analytics &nbsp;|&nbsp; **Repos:** [`ked-1823/car_color_detection`](https://github.com/ked-1823/car_color_detection) · [`ked-1823/Senior-Citizen-Detector`](https://github.com/ked-1823/Senior-Citizen-Detector)
-
-- **Problem:** Automating vehicle color differentiation, people counting, and demographic attribute detection across images and video streams.
-- **Built:** Implemented a `YOLOv8` + `OpenCV` vehicle and person detector with color-coded bounding boxes and Tkinter GUI (`car_color_detection`), alongside an `OpenCV` + `Keras` CNN video analyzer (`Senior-Citizen-Detector`) that predicts age/gender (`83.76%` gender accuracy) and logs senior citizens (aged 60+) to CSV.
-- **Stack:** `Python` `OpenCV` `YOLOv8 (Ultralytics)` `TensorFlow` `Keras` `Pillow` `Tkinter`
-
-<details>
-<summary><strong>Archive · Additional Verified Engineering Repositories</strong></summary>
-
-<br />
-
-| Repository | Focus | Core Stack |
-| :--- | :--- | :--- |
-| [`agentic-multi-channel-onboarding-system`](https://github.com/ked-1823/agentic-multi-channel-onboarding-system) | 6-agent modular lead ingestion, reconciliation, scoring &amp; unit tests | `Python` `JSON State` `Unit Tests` |
-| [`langchain-movie-recommendation`](https://github.com/ked-1823/langchain-movie-recommendation) | LLM movie recommender with structured prompt templates | `Python` `LangChain` `OpenRouter` `Streamlit` |
-| [`emotion-detection-from-speech`](https://github.com/ked-1823/emotion-detection-from-speech) | Audio spectrogram &amp; MFCC CNN classifier (`~80%` eval perf) | `Python` `TensorFlow` `Keras` `Librosa` `Streamlit` |
-| [`Extremist_detection`](https://github.com/ked-1823/Extremist_detection) | GRU neural text classifier served via Flask web app | `Python` `TensorFlow` `GRU` `Flask` |
-| [`my_portfolio`](https://github.com/ked-1823/my_portfolio) | Personal portfolio &amp; MDX project case studies ([Live](https://kedar-mane.vercel.app)) | `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` |
-
-</details>
-
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## 04 · Quest Log & Current Mission
@@ -171,8 +129,6 @@ Next.js UI <- FastAPI /chat <- OpenRouter LLM (Grounded Prompt) <- Top-K Similar
 | `Q-01` | Building practical RAG applications with reliable chunking, metadata filtering &amp; grounding | `In Progress` |
 | `Q-02` | Exploring agentic AI architectures, tool routing, evaluation harnesses &amp; safety guardrails | `In Progress` |
 | `Q-03` | Leveling up production backend engineering (`FastAPI`, REST APIs, testing &amp; `Docker`) | `Active` |
-| `Q-04` | Exploring industrial AI, shop-floor workflows &amp; predictive analytics applications (EDWPL) | `Active Exposure` |
-| `Q-05` | Strengthening system design and Data Structures &amp; Algorithms while shipping real software | `Ongoing` |
 
 > **Current Engineering Mission:** Advancing toward a high-ownership **AI/ML &amp; Software Engineer** profile focused on **LLM engineering**, **RAG systems**, **agentic AI**, **applied machine learning**, **production backend systems**, and **industrial predictive analytics**.
 

@@ -1,77 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 194" width="960" height="194" role="img" aria-label="Verified Achievements Console">
   <defs>
     <linearGradient id="achBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="100%" stop-color="#0E1526"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="958" height="192" rx="14" fill="url(#achBg)" stroke="#1E293B" stroke-width="1.3"/>
-  <circle cx="30" cy="30" r="4" fill="#F59E0B"/>
-  <text x="44" y="34" fill="#E2E8F0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8">ACHIEVEMENT CONSOLE // VERIFIED MILESTONES</text>
+  <rect x="1" y="1" width="958" height="192" rx="14" fill="url(#achBg)" stroke="#E2E8F0" stroke-width="1.3"/>
+  <circle cx="30" cy="30" r="4" fill="#D97706"/>
+  <text x="44" y="34" fill="#1E293B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8">ACHIEVEMENT CONSOLE // VERIFIED MILESTONES</text>
   <text x="936" y="34" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5">SYNCED: LEETCODE · GITHUB · EXPERIENCE</text>
   
   <g>
-    <rect x="22" y="54" width="217" height="122" rx="10" fill="#11192C" stroke="#253450" stroke-width="1.1"/>
-    <rect x="22" y="54" width="217" height="3" rx="1.5" fill="#F59E0B"/>
+    <rect x="22" y="54" width="217" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="22" y="54" width="217" height="3" rx="1.5" fill="#D97706"/>
 
     <g transform="translate(34, 68)">
-      <rect x="0" y="0" width="30" height="30" rx="7" fill="#241D11" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
-      <path d="M 10 15 L 15 10 L 20 15 L 15 20 Z" fill="none" stroke="#F59E0B" stroke-width="1.6"/><circle cx="15" cy="15" r="2" fill="#F59E0B"/>
+      <rect x="0" y="0" width="30" height="30" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M 10 15 L 15 10 L 20 15 L 15 20 Z" fill="none" stroke="#D97706" stroke-width="1.6"/><circle cx="15" cy="15" r="2" fill="#D97706"/>
     </g>
 
-    <text x="74" y="79" fill="#F59E0B" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">DSA · VERIFIED</text>
-    <text x="74" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">320 Solved</text>
+    <text x="74" y="79" fill="#D97706" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">DSA · VERIFIED</text>
+    <text x="74" y="97" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">320 Solved</text>
 
-    <line x1="36" y1="112" x2="225" y2="112" stroke="#1E293B" stroke-width="1"/>
-    <text x="36" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">LeetCode Problem Solving</text>
-    <text x="36" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">248 Easy · 69 Med · 3 Hard</text>
+    <line x1="36" y1="112" x2="225" y2="112" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="36" y="132" fill="#1E293B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">LeetCode Problem Solving</text>
+    <text x="36" y="152" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">248 Easy · 69 Med · 3 Hard</text>
   </g>
   <g>
-    <rect x="255" y="54" width="217" height="122" rx="10" fill="#11192C" stroke="#253450" stroke-width="1.1"/>
-    <rect x="255" y="54" width="217" height="3" rx="1.5" fill="#38BDF8"/>
+    <rect x="255" y="54" width="217" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="255" y="54" width="217" height="3" rx="1.5" fill="#0284C7"/>
 
     <g transform="translate(267, 68)">
-      <rect x="0" y="0" width="30" height="30" rx="7" fill="#0F2238" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-      <path d="M 15 9 L 17.5 13.5 L 22 14.2 L 18.6 17.5 L 19.4 22 L 15 19.8 L 10.6 22 L 11.4 17.5 L 8 14.2 L 12.5 13.5 Z" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+      <rect x="0" y="0" width="30" height="30" rx="7" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
+      <path d="M 15 9 L 17.5 13.5 L 22 14.2 L 18.6 17.5 L 19.4 22 L 15 19.8 L 10.6 22 L 11.4 17.5 L 8 14.2 L 12.5 13.5 Z" fill="none" stroke="#0284C7" stroke-width="1.4"/>
     </g>
 
-    <text x="307" y="79" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STREAK · BADGES</text>
-    <text x="307" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">100 &amp; 50 Days</text>
+    <text x="307" y="79" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">STREAK · BADGES</text>
+    <text x="307" y="97" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">100 &amp; 50 Days</text>
 
-    <line x1="269" y1="112" x2="458" y2="112" stroke="#1E293B" stroke-width="1"/>
-    <text x="269" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Coding Consistency</text>
-    <text x="269" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">100d ('26) · 50d ('25 &amp; '26)</text>
+    <line x1="269" y1="112" x2="458" y2="112" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="269" y="132" fill="#1E293B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Coding Consistency</text>
+    <text x="269" y="152" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">100d ('26) · 50d ('25 &amp; '26)</text>
   </g>
   <g>
-    <rect x="488" y="54" width="217" height="122" rx="10" fill="#11192C" stroke="#253450" stroke-width="1.1"/>
-    <rect x="488" y="54" width="217" height="3" rx="1.5" fill="#A855F7"/>
+    <rect x="488" y="54" width="217" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="488" y="54" width="217" height="3" rx="1.5" fill="#7C3AED"/>
 
     <g transform="translate(500, 68)">
-      <rect x="0" y="0" width="30" height="30" rx="7" fill="#1F1638" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-      <rect x="9" y="10" width="12" height="10" rx="2" fill="none" stroke="#A855F7" stroke-width="1.5"/><line x1="12" y1="15" x2="18" y2="15" stroke="#38BDF8" stroke-width="1.5"/>
+      <rect x="0" y="0" width="30" height="30" rx="7" fill="#F5F3FF" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="9" y="10" width="12" height="10" rx="2" fill="none" stroke="#7C3AED" stroke-width="1.5"/><line x1="12" y1="15" x2="18" y2="15" stroke="#0284C7" stroke-width="1.5"/>
     </g>
 
-    <text x="540" y="79" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">INTERNSHIP · '26</text>
-    <text x="540" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">USK</text>
+    <text x="540" y="79" fill="#7C3AED" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">INTERNSHIP · '26</text>
+    <text x="540" y="97" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">USK</text>
 
-    <line x1="502" y1="112" x2="691" y2="112" stroke="#1E293B" stroke-width="1"/>
-    <text x="502" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Backend Developer Intern</text>
-    <text x="502" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">REST APIs, SQL &amp; Integrations</text>
+    <line x1="502" y1="112" x2="691" y2="112" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="502" y="132" fill="#1E293B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Backend Developer Intern</text>
+    <text x="502" y="152" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">REST APIs, SQL &amp; Integrations</text>
   </g>
   <g>
-    <rect x="721" y="54" width="217" height="122" rx="10" fill="#11192C" stroke="#253450" stroke-width="1.1"/>
-    <rect x="721" y="54" width="217" height="3" rx="1.5" fill="#34D399"/>
+    <rect x="721" y="54" width="217" height="122" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="721" y="54" width="217" height="3" rx="1.5" fill="#059669"/>
 
     <g transform="translate(733, 68)">
-      <rect x="0" y="0" width="30" height="30" rx="7" fill="#0E2926" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="15" cy="15" r="5.5" fill="none" stroke="#34D399" stroke-width="1.5"/><circle cx="15" cy="15" r="2" fill="#34D399"/>
+      <rect x="0" y="0" width="30" height="30" rx="7" fill="#ECFDF5" stroke="#059669" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="15" cy="15" r="5.5" fill="none" stroke="#059669" stroke-width="1.5"/><circle cx="15" cy="15" r="2" fill="#059669"/>
     </g>
 
-    <text x="773" y="79" fill="#34D399" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">CURRENT · NOV '26</text>
-    <text x="773" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">EDWPL</text>
+    <text x="773" y="79" fill="#059669" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">CURRENT · NOV '26</text>
+    <text x="773" y="97" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">EDWPL</text>
 
-    <line x1="735" y1="112" x2="924" y2="112" stroke="#1E293B" stroke-width="1"/>
-    <text x="735" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">AI Executive Engineer</text>
-    <text x="735" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">Industrial AI &amp; IoT Exposure</text>
+    <line x1="735" y1="112" x2="924" y2="112" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="735" y="132" fill="#1E293B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">AI Executive Engineer</text>
+    <text x="735" y="152" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">Industrial AI &amp; IoT Exposure</text>
   </g>
 </svg>

@@ -7,12 +7,12 @@
 <br />
 
 <p align="center">
-  <a href="https://kedar-mane.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kedar--mane.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kedarmane18/"><img src="https://img.shields.io/badge/LinkedIn-kedarmane18-0F172A?style=flat-square&logo=linkedin&logoColor=70A5FD" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/kedar1823/"><img src="https://img.shields.io/badge/LeetCode-320_Solved-0F172A?style=flat-square&logo=leetcode&logoColor=F59E0B" alt="LeetCode" /></a>
-  <a href="https://huggingface.co/kedar18"><img src="https://img.shields.io/badge/Hugging_Face-kedar18-0F172A?style=flat-square&logo=huggingface&logoColor=FACC15" alt="Hugging Face" /></a>
-  <a href="https://github.com/ked-1823"><img src="https://img.shields.io/badge/GitHub-ked--1823-0F172A?style=flat-square&logo=github&logoColor=E2E8F0" alt="GitHub" /></a>
-  <a href="mailto:manekedar287@gmail.com"><img src="https://img.shields.io/badge/Email-manekedar287%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=34D399" alt="Email" /></a>
+  <a href="https://kedar-mane.vercel.app"><img src="https://img.shields.io/badge/Portfolio-kedar--mane.vercel.app-F1F5F9?style=flat-square&logo=vercel&logoColor=0284C7" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/kedarmane18/"><img src="https://img.shields.io/badge/LinkedIn-kedarmane18-F1F5F9?style=flat-square&logo=linkedin&logoColor=2563EB" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/kedar1823/"><img src="https://img.shields.io/badge/LeetCode-320_Solved-F1F5F9?style=flat-square&logo=leetcode&logoColor=D97706" alt="LeetCode" /></a>
+  <a href="https://huggingface.co/kedar18"><img src="https://img.shields.io/badge/Hugging_Face-kedar18-F1F5F9?style=flat-square&logo=huggingface&logoColor=CA8A04" alt="Hugging Face" /></a>
+  <a href="https://github.com/ked-1823"><img src="https://img.shields.io/badge/GitHub-ked--1823-F1F5F9?style=flat-square&logo=github&logoColor=0F172A" alt="GitHub" /></a>
+  <a href="mailto:manekedar287@gmail.com"><img src="https://img.shields.io/badge/Email-manekedar287%40gmail.com-F1F5F9?style=flat-square&logo=gmail&logoColor=059669" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -187,22 +187,22 @@ Next.js UI <- FastAPI /chat <- OpenRouter LLM (Grounded Prompt) <- Top-K Similar
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ked-1823&theme=tokyonight" alt="Kedar Mane GitHub Profile Summary and 1-Year Contribution Graph" width="820" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ked-1823&theme=default" alt="Kedar Mane GitHub Profile Summary and 1-Year Contribution Graph" width="820" />
 </div>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ked-1823&theme=tokyonight" alt="GitHub Stats" width="405" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ked-1823&theme=tokyonight" alt="Top Languages by Repository" width="405" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ked-1823&theme=default" alt="GitHub Stats" width="405" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ked-1823&theme=default" alt="Top Languages by Repository" width="405" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ked-1823&disable_animations=true&background=1a1b27&border=2a2d42&ring=70a5fd&fire=bf91f3&currStreakLabel=38bdae&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="GitHub Contribution Streak" width="465" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ked-1823&theme=tokyonight&utcOffset=5.5" alt="Commit Activity by Time (IST)" width="340" />
+  <img src="https://streak-stats.demolab.com?user=ked-1823&disable_animations=true&background=f8fafc&border=cbd5e1&ring=2563eb&fire=7c3aed&currStreakLabel=059669&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" alt="GitHub Contribution Streak" width="465" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ked-1823&theme=default&utcOffset=5.5" alt="Commit Activity by Time (IST)" width="340" />
 </p>
 
 <div align="center">
   <a href="https://leetcode.com/u/kedar1823/">
-    <img src="https://leetcard.jacoblin.cool/kedar1823?theme=dark&font=baloo&ext=heatmap&animations=false" alt="LeetCode Stats and 52-Week Activity Heatmap" width="540" />
+    <img src="https://leetcard.jacoblin.cool/kedar1823?theme=light&font=baloo&ext=heatmap&animations=false" alt="LeetCode Stats and 52-Week Activity Heatmap" width="540" />
   </a>
 </div>
 

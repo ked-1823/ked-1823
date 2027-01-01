@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 24" width="960" height="24" role="img" aria-label="Section divider">
   <defs>
     <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1322" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.75"/>
-      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#0D1322" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.75"/>
+      <stop offset="75%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <line x1="24" y1="12" x2="466" y2="12" stroke="url(#divGrad)" stroke-width="1.2"/>
   <line x1="494" y1="12" x2="936" y2="12" stroke="url(#divGrad)" stroke-width="1.2"/>
-  <polygon points="480,5 487,12 480,19 473,12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
-  <circle cx="480" cy="12" r="2.2" fill="#A855F7"/>
+  <polygon points="480,5 487,12 480,19 473,12" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.4"/>
+  <circle cx="480" cy="12" r="2.2" fill="#7C3AED"/>
 </svg>

@@ -49,12 +49,12 @@
 
   <line x1="508" y1="160" x2="920" y2="160" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Past Internship: Null Class -->
+  <!-- Past Internship: Udyog Suvidha Kendra (USK) -->
   <rect x="508" y="174" width="96" height="20" rx="4" fill="#18223C" stroke="#70A5FD" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="556" y="188" text-anchor="middle" fill="#70A5FD" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700">AUG–SEP 2025</text>
-  <text x="612" y="188" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Data Science Intern — Null Class</text>
+  <text x="556" y="188" text-anchor="middle" fill="#70A5FD" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700">OCT–NOV 2026</text>
+  <text x="612" y="188" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Backend Developer Intern — USK</text>
 
-  <text x="508" y="210" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="11.3">• Age Detection, Car Color Classification &amp; Speech Emotion models</text>
-  <text x="508" y="228" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="11.3">• Speech Emotion Recognition achieved ~80% evaluation performance</text>
-  <text x="508" y="246" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8">Stack: Python · TensorFlow · Keras · Scikit-learn · OpenCV</text>
+  <text x="508" y="210" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="11.8">Udyog Suvidha Kendra (USK) — Backend Services &amp; RESTful APIs</text>
+  <text x="508" y="228" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="11.3">• Databases, SQL queries, API testing, debugging &amp; integrations</text>
+  <text x="508" y="246" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.8">Focus: REST APIs · SQL · Security · Frontend Collab · Git</text>
 </svg>

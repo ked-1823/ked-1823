@@ -51,12 +51,12 @@
       <rect x="9" y="10" width="12" height="10" rx="2" fill="none" stroke="#A855F7" stroke-width="1.5"/><line x1="12" y1="15" x2="18" y2="15" stroke="#38BDF8" stroke-width="1.5"/>
     </g>
 
-    <text x="540" y="79" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">INTERNSHIP · '25</text>
-    <text x="540" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">Null Class</text>
+    <text x="540" y="79" fill="#A855F7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.5">INTERNSHIP · '26</text>
+    <text x="540" y="97" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">USK</text>
 
     <line x1="502" y1="112" x2="691" y2="112" stroke="#1E293B" stroke-width="1"/>
-    <text x="502" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Data Science Intern</text>
-    <text x="502" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">Age, Car Color, Speech (~80%)</text>
+    <text x="502" y="132" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Backend Developer Intern</text>
+    <text x="502" y="152" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.2">REST APIs, SQL &amp; Integrations</text>
   </g>
   <g>
     <rect x="721" y="54" width="217" height="122" rx="10" fill="#11192C" stroke="#253450" stroke-width="1.1"/>

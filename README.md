@@ -36,7 +36,7 @@
 </div>
 
 <details>
-<summary><strong>Inspect Detailed Experience Briefing — EDWPL Exposure &amp; Null Class Internship</strong></summary>
+<summary><strong>Inspect Detailed Experience Briefing — EDWPL Exposure &amp; USK Internship</strong></summary>
 
 <br />
 
@@ -45,10 +45,11 @@
   - Studying industrial manufacturing and shop-floor processes, including mechanical and electrical work-in-progress (WIP) tracking.
   - Gaining domain exposure to industrial welding systems (**TIG**, **MIG**, **ATIG**), **Sigmaweld Alex AC/DC** power sources, and **WeldWeb IoT**.
   - Exploring opportunities for predictive analytics, business intelligence dashboards, and AI-powered technical enquiry workflows.
-- **Data Science Intern — Null Class** *(Aug – Sep 2025)*
-  - Built applied machine learning and computer vision pipelines for **Age Detection**, **Car Color Classification**, and **Speech Emotion Recognition**.
-  - Executed dataset preprocessing, audio/image feature extraction, model training, and evaluation using **Python**, **TensorFlow**, **Keras**, **Scikit-learn**, and **OpenCV**.
-  - Speech Emotion Recognition achieved approximately **80%** evaluation performance.
+- **Backend Developer Intern — Udyog Suvidha Kendra (USK)** *(Oct – Nov 2026)*
+  - Developing backend services and RESTful APIs for practical applications.
+  - Working with databases, SQL queries, and backend integrations.
+  - Testing and debugging APIs while writing secure, maintainable code.
+  - Collaborating with frontend developers and using Git for reliable delivery.
 - **Education**: **B.Tech in Information Technology**, St. John College of Engineering and Management, Mumbai University *(Expected 2027)* · **Palghar, Maharashtra, India**.
 
 </details>

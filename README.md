@@ -20,8 +20,7 @@
     <a href="#01--character-profile--experience">Character Profile</a> &nbsp;·&nbsp;
     <a href="#02--technical-skill-tree">Skill Tree</a> &nbsp;·&nbsp;
     <a href="#03--mission-log--featured-projects">Featured Missions</a> &nbsp;·&nbsp;
-    <a href="#04--quest-log--current-mission">Quest Log</a> &nbsp;·&nbsp;
-    <a href="#05--achievements--live-telemetry">Live Telemetry</a>
+    <a href="#04--achievements--live-telemetry">Live Telemetry</a>
   </sub>
 </p>
 
@@ -122,19 +121,7 @@ Next.js UI <- FastAPI /chat <- OpenRouter LLM (Grounded Prompt) <- Top-K Similar
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
-## 04 · Quest Log & Current Mission
-
-| Quest ID | Active Objective | Status |
-| :--- | :--- | :--- |
-| `Q-01` | Building practical RAG applications with reliable chunking, metadata filtering &amp; grounding | `In Progress` |
-| `Q-02` | Exploring agentic AI architectures, tool routing, evaluation harnesses &amp; safety guardrails | `In Progress` |
-| `Q-03` | Leveling up production backend engineering (`FastAPI`, REST APIs, testing &amp; `Docker`) | `Active` |
-
-> **Current Engineering Mission:** Advancing toward a high-ownership **AI/ML &amp; Software Engineer** profile focused on **LLM engineering**, **RAG systems**, **agentic AI**, **applied machine learning**, **production backend systems**, and **industrial predictive analytics**.
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
-## 05 · Achievements & Live Telemetry
+## 04 · Achievements & Live Telemetry
 
 <div align="center">
   <img src="./assets/achievements-console.svg" alt="Verified Achievements Console" width="100%" />
